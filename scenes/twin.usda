@@ -1,0 +1,20 @@
+#usda 1.0
+(
+    subLayers = [
+        @./annotations.usda@,
+        @./materials.usda@,
+        @./base.usda@
+    ]
+    upAxis = "Y"
+)
+
+over "World"
+{
+    def DistantLight "SunLight"
+    {
+        float inputs:intensity = 3000
+        float3 xformOp:rotateXYZ = (-45, -20, 0)
+        uniform token[] xformOpOrder = ["xformOp:rotateXYZ"]
+    }
+}
+

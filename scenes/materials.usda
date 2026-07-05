@@ -1,0 +1,15 @@
+#usda 1.0
+
+over "World"
+{
+    over "Tank"
+    {
+        color3f[] primvars:displayColor = [(0.55, 0.27, 0.13)]
+    }
+
+    over "Pipe"
+    {
+        color3f[] primvars:displayColor = [(0.3, 0.35, 0.42)]
+    }
+}
+
